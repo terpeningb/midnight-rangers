@@ -1,7 +1,7 @@
 {
   "name": "Jones Midnight Rangers",
   "short_name": "Midnight Rangers",
-  "description": "An arcade beat-em-up. Level 1: the volcano.",
+  "description": "An arcade beat-em-up for the Midnight Rangers.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
